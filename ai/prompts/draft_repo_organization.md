@@ -29,6 +29,7 @@
 
 ## Human Review and Edits
 
-**AI tool used:** OpenAI ChatGPT through Codex. The exact model version was not recorded.
+**Prompt owner:** Benjamin Reyes  
+**AI model:** OpenAI GPT-6.2 Sol (used through Codex)
 
 We used the organization feedback to check where each artifact belonged. We kept the notebook’s tables and charts in `outputs/` and the AI review records in `ai/prompts/`. We updated the three review records with follow-up answers and removed the two debugging drafts from the current prompt folder.
