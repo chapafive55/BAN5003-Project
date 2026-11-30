@@ -23,6 +23,7 @@
 
 ## Human Review and Edits
 
-**AI tool used:** OpenAI ChatGPT through Codex. The exact model version was not recorded.
+**Prompt owner:** Benjamin Reyes  
+**AI model:** OpenAI GPT-6.2 Sol (used through Codex)
 
 We used the feedback to check the README against Millie’s independent test. She installed the pinned dependencies in a fresh Codespace, then ran the notebook locally because her PostgreSQL database was on her computer. That helped us distinguish a successful install from a successful database-backed run. Her local results matched the repo outputs.
