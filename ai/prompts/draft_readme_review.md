@@ -12,7 +12,15 @@
 - **Data load:** The README assumes the reader can obtain the course database settings and reach the PostgreSQL server. Verify that a new teammate knows where to get those settings and whether they need a VPN or another connection step.
 - **Run the analysis:** The README asks the reader to select the virtual environment’s notebook kernel. Verify that the kernel appears in their editor after following the install instructions and that they can tell when the run finished successfully.
 
+## Follow-up AI Response
+
+| README section | What a new teammate may have to guess | What to verify |
+|---|---|---|
+| Install | Which activation instruction applies to their shell and how to confirm they are using the new virtual environment. | Ask a Windows teammate to follow the PowerShell path and confirm the interpreter and notebook kernel are from the same environment. |
+| Data load | Where the grader gets the course database settings and whether that database is reachable from the environment running Python. | Check the local PostgreSQL path and any course-hosted path separately. Millie could install in Codespaces, but she needed her local environment to run against her local database. |
+| Run the analysis | Which kernel to select and what to look for when the notebook finishes. | Check that a first-time reader can find the expected SQL row counts `[70255, 1, 32]` and locate `outputs/analysis_summary.csv` to confirm the final totals. |
+
+
 ## Human Review and Edits
 
 Pending team review.
-

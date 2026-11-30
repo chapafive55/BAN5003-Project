@@ -16,7 +16,17 @@
 | Installation and instructions | `README.md` and `requirements.txt` are present. | Verify the dependencies install in a new environment by following the README. |
 | AI documentation and contributions | `ai/prompts/` contains prompt drafts, and `logs/` contains teammate logs. | Confirm each prompt actually used has its original response, model details, date, and reviewer notes. Check Git history separately for each teammate’s contributions. |
 
+## Follow-up AI Response
+
+| Requirement | What I can see | What I should check |
+|---|---|---|
+| Setup and data | `README.md`, `requirements.txt`, `.env.example`, `.gitignore`, and `data/` are present. The audited snapshot had only a marker in `data/`. | Confirm the README makes it clear that the notebook generates `data/eligible_orders.csv` from the SQL queries. |
+| Analysis and tests | There are three committed SQL files, a Python module in `src/`, a notebook in `notebooks/`, and tests in `tests/`. | Confirm that `main` contains the final notebook and that all cells run in order. |
+| Results | `outputs/` contains five CSV tables and two charts. | Compare regenerated tables with the committed files, especially the overall summary and the top-three table. |
+| Documentation | `docs/` contains the data dictionary, and `logs/` contains contribution records. | Check that the dictionary matches the current columns and that each teammate records what they actually did. |
+| AI records | `ai/prompts/` contains the prompt and response drafts. | Check the execution date, model details, and actual human follow-up for each record you submit. A directory listing cannot verify those details. |
+
+
 ## Human Review and Edits
 
 Pending team review.
-
