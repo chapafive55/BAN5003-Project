@@ -5,3 +5,14 @@
 **Task:** Point out any setup step that assumes I already know something or have a tool or file configured.  
 **Constraints:** Review the existing instructions only. Refuse to rewrite the README, invent a command, or claim you ran the project.  
 **Output format:** Give a short list with the README section, what’s unclear, and what I need to verify or clarify myself.
+
+## Original AI Response
+
+- **Install:** The README includes a Bash activation command and mentions the PowerShell equivalent. Verify that a Windows teammate can identify which line to use and confirm that their active interpreter belongs to the new virtual environment.
+- **Data load:** The README assumes the reader can obtain the course database settings and reach the PostgreSQL server. Verify that a new teammate knows where to get those settings and whether they need a VPN or another connection step.
+- **Run the analysis:** The README asks the reader to select the virtual environment’s notebook kernel. Verify that the kernel appears in their editor after following the install instructions and that they can tell when the run finished successfully.
+
+## Human Review and Edits
+
+Pending team review.
+
