@@ -1,0 +1,2 @@
+delivered_orders_in_window,no_item_records,missing_category_orders,mixed_category_orders,no_payment_records,multiple_payment_orders,missing_or_nonpositive_payment_orders,non_credit_card_orders,invalid_installment_orders,excluded_orders,eligible_orders,installment_orders
+96477,0,0,780,0,2875,4,24355,2,26222,70255,47586

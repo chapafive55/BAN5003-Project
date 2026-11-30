@@ -1,0 +1,2 @@
+eligible_orders,installment_orders,overall_installment_use_rate,qualifying_categories,stage1_eligible_orders,stage1_installment_orders,difference_from_stage1_eligible,difference_from_stage1_installments,sql_python_agree
+70255,47586,67.73325741940074,32,71253,48241,-998,-655,True
