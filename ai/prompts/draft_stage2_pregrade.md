@@ -33,6 +33,7 @@
 
 ## Human Review and Edits
 
-**AI tool used:** OpenAI ChatGPT through Codex. The exact model version was not recorded.
+**Prompt owner:** Benjamin Reyes  
+**AI model:** OpenAI GPT-6.2 Sol (used through Codex)
 
 We used the rubric feedback to prioritize an independent run and document the evidence. Millie completed the setup and local run, reported that the numbers matched, and opened pull requests for her testing log and AI disclosure. The feedback also helped us identify which prompt records needed human review and model details.
