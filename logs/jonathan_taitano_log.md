@@ -23,3 +23,9 @@ OpenAI ChatGPT was used to assist with debugging SQL queries, troubleshooting Py
 ## Verification
 
 The analysis notebook completed successfully, SQL and Python category results agreed, and all four synthetic unit tests passed.
+
+## Repository Contribution
+
+I completed my assigned Stage 2 analysis and documentation locally in VS Code. After verifying the results, I shared my completed project files with the team through a ZIP archive.
+
+Gavin Chapa uploaded my files to the team's GitHub repository on my behalf. My individual contributions are documented above.
